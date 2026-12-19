@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.viniciusith.syncer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ServerStatusMixin"
+  ],
+  "client": [
+    "client.JoinMultiplayerScreenMixin",
+    "client.ServerDataMixin",
+    "client.ServerStatusListenerMixin",
+    "client.ServerStatusPingerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
